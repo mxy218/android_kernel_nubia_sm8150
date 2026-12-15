@@ -1,0 +1,3 @@
+menuconfig NUBIA_DRIVERS
+	bool "Nubia device drivers"
+	default n
