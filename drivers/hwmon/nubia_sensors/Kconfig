@@ -1,0 +1,5 @@
+menuconfig NUBIA_SENSORS
+	tristate "Nubia dual light and proximity sensors"
+if NUBIA_SENSORS
+source "drivers/hwmon/nubia_sensors/double_sensors/Kconfig"
+endif
