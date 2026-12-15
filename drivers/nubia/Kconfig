@@ -1,3 +1,8 @@
 menuconfig NUBIA_DRIVERS
 	bool "Nubia device drivers"
 	default n
+if NUBIA_DRIVERS
+config NUBIA_TOUCH
+	bool "NX627J dual touch panels"
+source "drivers/nubia/touch/Kconfig"
+endif
