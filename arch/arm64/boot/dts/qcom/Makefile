@@ -195,7 +195,7 @@ dtb-$(CONFIG_ARCH_SDXPRAIRIE) += sdxprairie-rumi.dtb \
 	sdxprairie-mtp.dtb
 
 ifeq ($(CONFIG_ARM64),y)
-always		:= $(dtb-y)
+always		:= $(if $(NUBIA_DTS_NAME),$(NUBIA_DTS_NAME),$(dtb-y))
 subdir-y	:= $(dts-dirs)
 else
 targets += dtbs
