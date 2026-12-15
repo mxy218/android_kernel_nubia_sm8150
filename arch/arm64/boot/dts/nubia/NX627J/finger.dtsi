@@ -222,6 +222,7 @@
 
 &pcie1 {
 	/delete-property/ perst-gpio;
+	pinctrl-0 = <&pcie1_clkreq_default &pcie1_wake_default>;
 };
 
 &extcon_usb1 {
@@ -250,5 +251,7 @@
 
 &aqt1000_cdc {
 	/delete-property/ qcom,gpio-connect;
+	/delete-property/ pinctrl-0;
+	/delete-property/ pinctrl-names;
 };
 /* Depend on hardware SCH, overrides conflict  end*/
