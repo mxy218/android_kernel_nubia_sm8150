@@ -14,6 +14,8 @@
 
 #include "sm8150-v2.dtsi"
 #include "sm8150-mtp.dtsi"
+/* Supply audio nodes before applying NX627J GPIO overrides. */
+#include "sm8150-mtp-audio-overlay.dtsi"
 
 / {
 	model = "Qualcomm Technologies, Inc. SM8150 V2 MTP";
