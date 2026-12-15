@@ -3,4 +3,5 @@ menuconfig NUBIA_LED
 if NUBIA_LED
 source "drivers/leds/nubia_led/aw9106_led0/Kconfig"
 source "drivers/leds/nubia_led/aw9106_led1/Kconfig"
+source "drivers/leds/nubia_led/aw8695/Kconfig"
 endif
